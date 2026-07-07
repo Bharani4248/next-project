@@ -1,0 +1,344 @@
+.ief-wrapper {
+  padding: 4px 0;
+}
+
+/* Main Card */
+.ief-card {
+  background: #fff;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+/* Card Header */
+.ief-card-header {
+  padding: 20px 28px 12px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: none;
+}
+
+/* Form Title */
+.ief-form-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #01685d;
+  margin: 0;
+}
+
+/* Label */
+.ief-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2e2e2e;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Table Header */
+.ief-table .p-datatable-thead > tr > th {
+  background-color: #f0f0f0;
+  color: #1f1f1f !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  padding: 9px 16px !important;
+  border-bottom: 1px solid #d0e8e4 !important;
+}
+
+/* Table Rows */
+.ief-table .p-datatable-tbody > tr > td {
+  font-size: 14px !important;
+  padding: 8px 16px !important;
+  color: #444 !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+  border-right: none !important;
+  border-left: none !important;
+}
+
+.ief-table .p-datatable-tbody > tr:last-child > td {
+  border-bottom: none !important;
+}
+
+.evaluation-dropdown .p-dropdown-item {
+  font-size: 14px !important;
+  
+}
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  color: #666 !important;
+}
+.p-dropdown-label.p-inputtext.p-placeholder {
+  padding-left: 10px !important;
+  font-size: 14px !important;
+  color: #888 !important;
+}
+.p-dropdown-label.p-inputtext {
+    padding-left: 10px !important;
+    font-size: 14px !important;
+    color: #333 !important;
+}
+.p-inputtext::placeholder {
+  padding-left: 10px;
+  font-size: 14px;
+  color: #999;
+}
+.p-multiselect.p-multiselect-label.p-placeholder {
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+  padding-top: 1px !important;
+  padding-bottom: 1px !important;
+  font-size: 14px !important;
+  color: #888 !important;
+}
+/* Fix MultiSelect placeholder vertical center */
+.p-multiselect .p-multiselect-label {
+  display: flex !important;
+  align-items: center !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  height: 100% !important;
+  font-size: 14px !important;
+  color: #888 !important;
+  padding-left: 12px !important;
+}
+
+/* Fix MultiSelect height alignment */
+.p-multiselect {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.p-multiselect .p-multiselect-trigger {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Fix placeholder text center */
+.p-multiselect .p-multiselect-label.p-placeholder {
+  display: flex !important;
+  align-items: center !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  padding-left: 12px !important;
+  color: #888 !important;
+  font-size: 14px !important;
+}
+/* Gap between header text and sort icon */
+.ief-table .p-datatable-thead > tr > th .p-column-header-content {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+.ief-table .p-datatable-thead > tr > th .p-sortable-column-icon {
+  margin-left: 4px !important;
+  font-size: 0.58rem !important;
+}
+/* Result Type table row borders */
+.ief-table .p-datatable-tbody > tr > td {
+  border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.ief-table .p-datatable-tbody > tr:hover > td {
+  background-color: #f9fffe !important;
+}
+/* Vertical divider line in result table */
+.ief-table .p-datatable-tbody > tr > td:first-child {
+  border-right: 1px solid #e0e0e0 !important;
+}
+
+.ief-table .p-datatable-thead > tr > th:first-child {
+  border-right: 1px solid #d0ede8 !important;
+}
+/* Competency Matrix second row grey */
+.competency-table .p-datatable-thead > tr > th {
+  background-color: #f5f5f5 !important;
+  color: #444 !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  border-top: 1px solid #e0e0e0 !important;
+  border-bottom: 1px solid #e0e0e0 !important;
+  border-right: none !important;
+  border-left: none !important;
+  padding: 10px 16px !important;
+}
+.competency-table .p-datatable-thead > tr > th,
+.competency-table .p-datatable-tbody > tr > td {
+  border-right: 1px solid #d4d4d4 !important;
+}
+.p-dropdown-label {
+  display: flex !important;
+  align-items: center !important;
+  font-size: 14px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+.p-dropdown-item {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+.p-dropdown-label.p-inputtext {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+.p-multiselect-label {
+  display: flex !important;
+  align-items: center !important;
+  font-size: 14px !important;
+}
+.p-inputtext::placeholder {
+  font-size: 14px !important;
+  line-height: 34px !important;
+}
+.p-multiselect-label {
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  font-size: 14px !important;
+}
+
+.p-multiselect {
+  height: 34px !important;
+}
+/* FIX: center placeholder + selected text in MultiSelect */
+.p-multiselect {
+  height: 36px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* inner label container */
+.p-multiselect .p-multiselect-label-container {
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+}
+
+/* actual label / placeholder text */
+.p-multiselect .p-multiselect-label {
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  line-height: 36px !important;
+}
+
+/* remove default misalignment */
+.p-multiselect-label.p-placeholder {
+  line-height: 36px !important;
+}
+/* Full table border */
+.ief-table .p-datatable-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* Header cells */
+.ief-table .p-datatable-thead > tr > th {
+  border: 1px solid #dcdcdc !important;
+}
+
+/* Body cells */
+.ief-table .p-datatable-tbody > tr > td {
+  border: 1px solid #e0e0e0 !important;
+}
+
+/* Optional outer border */
+.ief-table {
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.ief-table .p-column-header-content {
+  justify-content: center !important;
+}
+.matrix-main-header {
+  background: #00574e !important;
+  color: #fff !important;
+  text-align: center !important;
+}
+
+.matrix-main-header .p-column-header-content {
+  justify-content: center !important;
+}
+/* Top merged header row */
+.ief-table .p-columngroup-header tr:first-child th {
+  background: #00574e !important;
+  color: #fff !important;
+  text-align: center !important;
+  border: 1px solid #00574e !important;
+}
+
+/* Center the text */
+.ief-table .p-columngroup-header .p-column-header-content {
+  justify-content: center !important;
+}
+
+/* Remove vertical column lines only for interview list table */
+.interview-list-table .p-datatable-thead > tr > th,
+.interview-list-table .p-datatable-tbody > tr > td {
+  border-left: none !important;
+  border-right: none !important;
+}
+
+/* Keep only bottom row line */
+.interview-list-table .p-datatable-tbody > tr > td {
+  border-top: none !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+}
+
+/* Remove first column special divider */
+.interview-list-table .p-datatable-tbody > tr > td:first-child,
+.interview-list-table .p-datatable-thead > tr > th:first-child {
+  border-right: none !important;
+}
+
+.ief-table .p-sortable-column-icon {
+  font-size: 14px !important;
+  width: 12px !important;
+  height: 12px !important;
+}
+.ief-card-header .p-button .p-button-icon {
+  font-size: 14px !important;
+}
+
+/* Toast container */
+.p-toast .p-toast-message {
+  min-height: 70px;
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+/* Toast content */
+.p-toast .p-toast-message-content {
+  padding: 12px 14px;
+  align-items: center;
+}
+
+/* Title */
+.p-toast .p-toast-summary {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Message text */
+.p-toast .p-toast-detail {
+  font-size: 14px;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+/* Icon size */
+.p-toast .p-toast-message-icon {
+  font-size: 14px !important;
+  margin-right: 12px;
+}

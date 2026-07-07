@@ -1,0 +1,135 @@
+.navbar-wrapper {
+  height: 60px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  border-top: 3px solid #00897b;
+  /* border-bottom: 1px solid #f0f0f0; */
+  gap: 4px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  margin-right: 4px;
+}
+
+.navbar-hamburger {
+  margin: 0 12px;
+  cursor: pointer;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+
+.navbar-tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+}
+
+.nav-tab-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: #555;
+  white-space: nowrap;
+}
+
+.nav-tab-item:hover {
+  background: #f0f7f6;
+  color: #00897b;
+}
+
+.nav-tab-active {
+  background: #00897b !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.nav-tab-active i {
+  color: #fff !important;
+}
+
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.btn-ou-section {
+  background: #00897b;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+
+.navbar-icon-btn {
+  width: 34px;
+  height: 34px;
+  background: #f0faf8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  color: #555;
+  font-size: 1rem;
+}
+
+.navbar-icon-btn:hover {
+  background: #e0f2ef;
+}
+
+
+.bell-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #e53935;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #fff;
+}
+
+
+.navbar-avatar {
+  width: 34px;
+  height: 34px;
+  background: #00897b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}

@@ -1,0 +1,144 @@
+.pms-sidebar-wrapper {
+  width: 230px;
+  min-width: 230px;
+  background: #fff;
+  border-right: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0;
+  overflow-y: auto;
+}
+
+/* ── Search ── */
+.pms-sidebar-search {
+  padding: 0 14px 10px 14px;
+}
+
+.pms-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 7px 12px;
+}
+
+.pms-search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 13px;
+  color: #333;
+  width: 100%;
+  box-shadow: none;
+}
+
+.pms-search-box input::placeholder {
+  color: #aaa;
+}
+
+/* ── Menu list ── */
+.pms-sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+/* ── Top-level menu item ── */
+.pms-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #444;
+  cursor: pointer;
+  border-radius: 0;
+  transition: background 0.15s;
+  position: relative;
+}
+
+.pms-menu-item:hover {
+  background: #f5f5f5;
+  color: #00897b;
+}
+
+.pms-menu-item i {
+  font-size: 15px;
+  color: #888;
+  flex-shrink: 0;
+}
+
+.pms-menu-item:hover i {
+  color: #00897b;
+}
+
+/* Active top-level item */
+.pms-menu-active {
+  background: #e8f5f3 !important;
+  color: #00897b !important;
+  font-weight: 600 !important;
+  border-left: 3px solid #00897b;
+  padding-left: 15px !important;
+}
+
+.pms-menu-active i {
+  color: #00897b !important;
+}
+
+/* ── NavLink reset ── */
+.pms-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ── Submenu list ── */
+.pms-submenu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #fafafa;
+  border-left: none;
+}
+
+/* ── Submenu item ── */
+.pms-submenu-item {
+  padding: 9px 18px 9px 44px;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  font-weight: 400;
+}
+
+.pms-submenu-item:hover {
+  background: #f0faf8;
+  color: #00897b;
+}
+
+/* Active submenu item */
+.pms-submenu-active {
+  color: #00897b !important;
+  font-weight: 600 !important;
+  background: #e8f5f3 !important;
+}
+
+/* ── Submenu section label (non-clickable header inside submenu) ── */
+.pms-submenu-section-label {
+  padding: 6px 18px 4px 44px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: default;
+}
